@@ -36,6 +36,8 @@ jobs:
       environment: ${{ github.event.inputs.environment }}
       lambda_function_name: rsp-nonprod-apis-notify-${{ matrix.lambdaName }}
       bucket_key: notify/${{ matrix.lambdaName }}/${{ github.event.inputs.zip_archive }}
+      lambda-function-name: ''
+      bucket-key: ''
     permissions:
       id-token: write
     secrets:
