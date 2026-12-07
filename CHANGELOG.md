@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.1.0](https://github.com/dvsa/rsp-gov-notify/compare/v4.0.0...v4.1.0) (2026-12-07)
+
+
+### Features
+
+* Node24 upgrade ([#68](https://github.com/dvsa/rsp-gov-notify/issues/68)) ([d95b776](https://github.com/dvsa/rsp-gov-notify/commit/d95b776e3c7a4e05e8a4c63a662a921a0adc0a14))
+
 ## [4.0.0](https://github.com/dvsa/rsp-gov-notify/compare/v3.1.0...v4.0.0) (2024-08-16)
 
 
