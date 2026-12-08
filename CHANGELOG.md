@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.1.1](https://github.com/dvsa/rsp-gov-notify/compare/v4.1.0...v4.1.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* add pr title check to ensure release please pr are opened ([#71](https://github.com/dvsa/rsp-gov-notify/issues/71)) ([84c565e](https://github.com/dvsa/rsp-gov-notify/commit/84c565e9bbf2156d8a724356ab9098a9bb4905d1))
+
 ## [4.1.0](https://github.com/dvsa/rsp-gov-notify/compare/v4.0.0...v4.1.0) (2026-12-07)
 
 
